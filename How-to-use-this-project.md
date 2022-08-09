@@ -1,0 +1,1 @@
+The architecture of this project when used with docker is structured with one docker nginx proxy and 2 dockers with ngnix serving blazor wasm applications and 2 with .net core api for the serverside.
